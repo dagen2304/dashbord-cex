@@ -112,4 +112,5 @@ docker compose exec backend curl -fs http://localhost:8000/ready
 - [docs/REFONTE.md](docs/REFONTE.md) : refonte v3, procédure de mise en production, lot 2
 - [docs/DEPLOIEMENT_RHEL.md](docs/DEPLOIEMENT_RHEL.md) : **production sur serveur RHEL** (Podman + Quadlet, installation hors ligne, sauvegardes, mises à jour, flux réseau)
 - [docs/ROTATION_SECRETS.md](docs/ROTATION_SECRETS.md) : rotation des secrets (phase 0)
-- [docs/architecture/noc-infra-architecture.drawio](docs/architecture/noc-infra-architecture.drawio) : schéma d'architecture (composants, flux, assistant MCP prévu) — à ouvrir dans draw.io / diagrams.net
+- [docs/architecture/noc-infra-couches.drawio](docs/architecture/noc-infra-couches.drawio) : architecture en couches (vue de synthèse, assistant MCP prévu) — à ouvrir dans draw.io / diagrams.net
+- [docs/architecture/noc-infra-architecture.drawio](docs/architecture/noc-infra-architecture.drawio) : schéma technique détaillé (composants, flux, assistant MCP prévu) — à ouvrir dans draw.io / diagrams.net
